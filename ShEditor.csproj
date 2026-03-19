@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ShEditor</AssemblyName>
+    <RootNamespace>ShEditor</RootNamespace>
+    <ApplicationIcon>Assets\sdatastudio.ico</ApplicationIcon>
+    <Version>2.0.0</Version>
+    <Product>ShEditor</Product>
+    <Title>ShEditor</Title>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\sdatastudio.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Parsec.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
